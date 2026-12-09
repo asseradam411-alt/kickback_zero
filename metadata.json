@@ -1,0 +1,6 @@
+{
+  "name": "Kickback Zero",
+  "description": "2D pixel-art recoil-propulsion shooter where firing your mouse-aimed gun moves you, fighting fire drones, zombies, aliens, and flying robots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
